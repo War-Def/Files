@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="65e7a2f5-2908-4c9a-8096-a0644ecaed5f">
+  <producedTypes>
+    <objectType typeId="6a5c7afd-da45-492d-8e57-b0b16fe18d7d" valueTypeId="2b54dd91-108e-4596-947c-e3a57c5ac45a"/>
+    <managerType typeId="9b5a1725-547c-4029-a0e9-07a5541f336b" valueTypeId="b82295d3-8dc2-422b-b76c-f4bc78145acc"/>
+  </producedTypes>
+  <name>РаботаСФайлами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с файлами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:DataProcessor>
