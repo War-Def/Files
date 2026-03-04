@@ -112,7 +112,6 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
-  <defaultListForm>Catalog.Файлы.Form.ФормаСписка</defaultListForm>
   <attributes uuid="a13de2f7-ee79-4b20-98e9-e22cf3cffdda">
     <name>Расширение</name>
     <synonym>
@@ -203,7 +202,7 @@
     <use>ForFolderAndItem</use>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <forms uuid="23b3fce6-f910-4191-8cca-104201ea10b6">
+  <forms uuid="5cd45ff6-53fd-4768-bb37-fe6480d9c2a4">
     <name>ФормаСписка</name>
     <synonym>
       <key>ru</key>
