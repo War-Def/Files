@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89175404-80df-48f6-bbd8-8075f0a49e16">
+  <producedTypes>
+    <objectType typeId="2b3800c2-34ed-4998-8da7-c64ff665d116" valueTypeId="0c1b503f-d625-4ce8-bc56-6b9cc6d3eda6"/>
+    <refType typeId="2cea861c-30e6-4eb8-b24b-2cb189bd7ca2" valueTypeId="83bd1b00-b040-4ebd-a23b-d8bdace3c234"/>
+    <selectionType typeId="8c49ead4-b757-40fa-80e8-22aaf0cac6e8" valueTypeId="3f14692e-ddcb-4724-ba35-7793badc44fb"/>
+    <listType typeId="86cf1824-f585-482f-9539-10da84556761" valueTypeId="47db8ac9-ea0b-4fff-9aa3-19281bb1fabf"/>
+    <managerType typeId="86a0cdfe-681a-4a1c-9769-005f700304d1" valueTypeId="216d7827-c4d5-4316-ac72-8b8874c7c061"/>
+    <containerType typeId="4c0a34c7-6e51-4cd5-930b-7ff121741a4c" valueTypeId="7c4d435b-9092-4f5e-adf3-597128ca3a53"/>
+  </producedTypes>
+  <name>ХарактеристикиГостиничныхНомеров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Характеристики гостиничных номеров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ХарактеристикиГостиничныхНомеров.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ХарактеристикиГостиничныхНомеров.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Характеристика гостиничных номеров</value>
+  </objectPresentation>
+  <characteristicExtValues>Catalog.ЗначенияХарактеристик</characteristicExtValues>
+  <type>
+    <types>CatalogRef.ЗначенияХарактеристик</types>
+    <types>Boolean</types>
+    <types>String</types>
+    <types>Date</types>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>15</precision>
+      <scale>2</scale>
+    </numberQualifiers>
+    <stringQualifiers>
+      <length>1024</length>
+    </stringQualifiers>
+    <dateQualifiers/>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

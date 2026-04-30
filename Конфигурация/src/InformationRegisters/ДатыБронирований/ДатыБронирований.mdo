@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="31cf41e9-6956-4df5-8af8-a39ac95a3624">
+  <producedTypes>
+    <selectionType typeId="7bb311cd-2306-48e1-8dd6-f814c1a66f6b" valueTypeId="690e5001-5eac-4e42-933f-7011474296cb"/>
+    <listType typeId="0e27dc87-1562-4645-a865-8fb0eae5f0b7" valueTypeId="e1684735-7e22-4df1-879b-d4e13630ab11"/>
+    <managerType typeId="f405c27b-6f23-4a9b-8929-9f6cc8c950fc" valueTypeId="3215fb59-dd31-45f2-9c89-0aed10d7b79e"/>
+    <recordSetType typeId="587212b6-bc30-40b4-886b-405b101e10f1" valueTypeId="9a6f99c9-d648-40c5-a8d0-efd76c0cb9ca"/>
+    <recordKeyType typeId="3a582889-243b-4bc3-af5c-2afcdd17985c" valueTypeId="0a17adfd-25b9-41eb-af3d-42768716b129"/>
+    <recordType typeId="c64e368e-0e70-4a36-a0eb-22e31324c292" valueTypeId="476c470e-4a9b-4fd5-a4cc-ad6ec5f24804"/>
+    <recordManagerType typeId="077007d1-c42f-41e3-ae3b-a2a86b3bfc5f" valueTypeId="4bb56966-662c-4354-99e1-066695482fab"/>
+  </producedTypes>
+  <name>ДатыБронирований</name>
+  <synonym>
+    <key>ru</key>
+    <value>Даты бронирований</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Даты бронирования</value>
+  </recordPresentation>
+  <resources uuid="eb11be44-8c04-4de4-b6a2-8a6e2f6eeaa5">
+    <name>ДатаОкончания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата окончания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="9da69c1b-211c-44cd-bb9f-36d19cdb4fb4">
+    <name>Номер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номера</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8cc76f4b-ac33-496f-a406-f4dfbfb93c24">
+    <name>ДатаНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

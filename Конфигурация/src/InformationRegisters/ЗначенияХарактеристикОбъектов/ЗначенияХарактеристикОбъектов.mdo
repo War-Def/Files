@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2e101ecd-3d9a-4ae0-94d0-154b30ab1f1f">
+  <producedTypes>
+    <selectionType typeId="2ba65949-f2af-4873-b932-a1eac41b65d0" valueTypeId="06bc147d-6770-4397-9291-585a41ebabf9"/>
+    <listType typeId="1a3f31f0-124d-47ef-89cb-9288e9f313b1" valueTypeId="5acd7ac8-f438-4d49-b377-a9620fbcf7d8"/>
+    <managerType typeId="11484004-fb4f-4129-b5b2-320060575c5f" valueTypeId="70444d43-7ece-4973-bdb3-db778d02afb3"/>
+    <recordSetType typeId="4363e2ae-d86e-434e-b709-dd9b4ef2f752" valueTypeId="13e5c4e6-ff2b-4709-81ba-fb4abe7ebe91"/>
+    <recordKeyType typeId="f97b5c67-edcb-4a6f-89d1-d4f392f346c0" valueTypeId="3e5764c2-bfbb-49b5-95b7-c7865fd7982e"/>
+    <recordType typeId="a4d13862-3221-44fe-8ef0-d924da40e81a" valueTypeId="84da2ff4-2ad1-489c-8902-6b621f7df855"/>
+    <recordManagerType typeId="e0e51481-0a67-42be-8858-6a2504e7dd18" valueTypeId="cba87f2b-978a-412d-95ae-68e41bd54065"/>
+  </producedTypes>
+  <name>ЗначенияХарактеристикОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Значения характеристик объектов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="89bdd91e-8359-4059-83db-6918ca461e21">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Characteristic.ХарактеристикиНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>InformationRegister.ЗначенияХарактеристикОбъектов.Dimension.Свойство</field>
+    </choiceParameterLinks>
+    <linkByType>
+      <field>InformationRegister.ЗначенияХарактеристикОбъектов.Dimension.Свойство</field>
+    </linkByType>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="7add5027-6060-49d6-8be2-5b9faedd6958">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="5be3e5a7-5f41-46f3-b9b3-f336a1911fc8">
+    <name>Свойство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Свойство</value>
+    </synonym>
+    <type>
+      <types>ChartOfCharacteristicTypesRef.ХарактеристикиНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

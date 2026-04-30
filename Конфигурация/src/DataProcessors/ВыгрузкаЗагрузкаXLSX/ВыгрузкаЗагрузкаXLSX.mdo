@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ab2c7c4e-a228-4c1c-8aff-189023d7173d">
+  <producedTypes>
+    <objectType typeId="85b28065-2275-4b07-a24b-242c8a0b2306" valueTypeId="62a6cdab-185d-42e1-adfd-75ee71fe75d8"/>
+    <managerType typeId="00d73d9b-49c2-4197-9991-f1bb600644e7" valueTypeId="b677c95f-7120-457b-b301-4ed6dedbf493"/>
+  </producedTypes>
+  <name>ВыгрузкаЗагрузкаXLSX</name>
+  <synonym>
+    <key>ru</key>
+    <value>XLSX (Выгрузка и загрузка)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ВыгрузкаЗагрузкаXLSX.Form.Форма</defaultForm>
+  <forms uuid="78553332-4fd7-4cd7-8e52-41393840ad27">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

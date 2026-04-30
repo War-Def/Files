@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e44c1d3f-c443-40c2-b050-916a58680073">
+  <producedTypes>
+    <objectType typeId="511896b2-fba8-42c7-8b51-e95249607331" valueTypeId="4d2dbea8-9be0-41f6-841a-3f787142e671"/>
+    <refType typeId="5f27d411-b822-45ca-87cb-03b71f1924e9" valueTypeId="294b7b4b-c857-46de-acd6-787af3db0bea"/>
+    <selectionType typeId="5e65f5e7-e30d-4cd4-a57d-dd60925a1f94" valueTypeId="2f607aa5-ae0f-4335-840d-72d3faaaaec4"/>
+    <listType typeId="fd5e1763-5703-4b47-a766-fb6a0435dc1b" valueTypeId="e6acb9e4-c234-466e-85d6-1cf3f9de5a9a"/>
+    <managerType typeId="d47c712c-d61f-417f-8476-fced794cdbb7" valueTypeId="5dfa3e69-0d70-4c41-a572-3da0d84f9ec6"/>
+  </producedTypes>
+  <name>Номера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номера</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номера.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Номера.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Номер</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

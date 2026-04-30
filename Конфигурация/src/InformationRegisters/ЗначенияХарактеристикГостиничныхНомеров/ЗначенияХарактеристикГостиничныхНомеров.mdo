@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b4d4138f-3259-40ba-ad31-e07bf7bf5007">
+  <producedTypes>
+    <selectionType typeId="fa706b2a-a1a5-4201-8537-765438f2c2e7" valueTypeId="d34d1c26-f1a9-4f4f-b11f-be129f0244aa"/>
+    <listType typeId="74876419-be8f-4d4a-a8c1-ff8593ccc683" valueTypeId="3fc5cc9f-449e-4d5c-bba9-6a07c6744e5d"/>
+    <managerType typeId="829a5cf5-b919-4b04-8aad-47e83f961f6e" valueTypeId="359519af-dc25-4ea7-aa15-a36bfb9e2211"/>
+    <recordSetType typeId="efbf634d-76c1-4eae-abf6-f806688a2c9a" valueTypeId="e1287380-6ece-4856-8154-f856ec76b982"/>
+    <recordKeyType typeId="f69d27ed-526e-4b44-bd2a-7af16cec1a9a" valueTypeId="e7a79fb2-91ea-4e5a-b8d0-0d75250ac65c"/>
+    <recordType typeId="7afb02d1-7054-446a-be74-e25a97f753df" valueTypeId="2a3df01d-95e8-41aa-b093-5b56deb0f756"/>
+    <recordManagerType typeId="e20ea51c-b10f-4d44-8098-41827283a3d2" valueTypeId="1ecd40f8-7a54-4490-ad8c-351515b73fd3"/>
+  </producedTypes>
+  <name>ЗначенияХарактеристикГостиничныхНомеров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Значения характеристик гостиничных номеров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2c1a15f4-fa86-412c-a699-c864a4a8b770">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Characteristic.ХарактеристикиГостиничныхНомеров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>InformationRegister.ЗначенияХарактеристикГостиничныхНомеров.Dimension.Свойство</field>
+    </choiceParameterLinks>
+    <linkByType>
+      <field>InformationRegister.ЗначенияХарактеристикГостиничныхНомеров.Dimension.Свойство</field>
+    </linkByType>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="a137fa4f-ee01-44f6-b469-4c0ccb7adb2d">
+    <name>Обьект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обьект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номера</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="49665684-008e-4270-b375-80fa652837e5">
+    <name>Свойство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Свойство</value>
+    </synonym>
+    <type>
+      <types>ChartOfCharacteristicTypesRef.ХарактеристикиГостиничныхНомеров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

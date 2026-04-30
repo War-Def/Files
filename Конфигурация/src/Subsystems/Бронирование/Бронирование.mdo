@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e8d2bead-2827-4d58-a5d2-51fc08755b62">
+  <name>Бронирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бронирование</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Номера</content>
+  <content>ChartOfCharacteristicTypes.ХарактеристикиГостиничныхНомеров</content>
+  <content>InformationRegister.ЗначенияХарактеристикГостиничныхНомеров</content>
+  <content>Catalog.ЗначенияХарактеристик</content>
+  <content>InformationRegister.ДатыБронирований</content>
+  <content>DataProcessor.ВыгрузкаЗагрузкаXLSX</content>
+</mdclass:Subsystem>

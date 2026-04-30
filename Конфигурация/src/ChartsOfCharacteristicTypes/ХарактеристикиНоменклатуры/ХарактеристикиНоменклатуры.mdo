@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0285030e-0a45-4beb-8bcf-712c17edbd5b">
+  <producedTypes>
+    <objectType typeId="e90377a0-3d65-4d18-952a-282fad36bf39" valueTypeId="86bde6c0-58e9-4383-90ce-4ff205baec7b"/>
+    <refType typeId="2763b36f-252d-4002-b5e8-ec945391f46f" valueTypeId="f7dfacc7-f1c7-451b-b792-5108eb866789"/>
+    <selectionType typeId="d18bd64f-fe9e-4e2a-97a8-1de3f097b5fe" valueTypeId="df0e355d-6afe-4b6d-85d1-862373f3f411"/>
+    <listType typeId="3805a5e5-8f75-4139-a6b6-17307e1b1cc4" valueTypeId="8a8b1742-4274-49a3-afb7-5ca9b6ee3bc1"/>
+    <managerType typeId="9944a570-cd78-42be-9cb0-074e14662e3a" valueTypeId="da946358-a565-4ea6-8574-af457a14f200"/>
+    <containerType typeId="ecffe65a-b232-4b0e-9218-ff290716b25c" valueTypeId="ed73597f-eca6-4ebd-a588-22359837c5ab"/>
+  </producedTypes>
+  <name>ХарактеристикиНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Характеристики номенклатуры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ХарактеристикиНоменклатуры.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ХарактеристикиНоменклатуры.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Характеристика номенклатуры</value>
+  </objectPresentation>
+  <characteristicExtValues>Catalog.ЗначенияХарактеристик</characteristicExtValues>
+  <type>
+    <types>CatalogRef.ЗначенияХарактеристик</types>
+    <types>Boolean</types>
+    <types>String</types>
+    <types>Date</types>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>15</precision>
+      <scale>2</scale>
+    </numberQualifiers>
+    <stringQualifiers>
+      <length>1024</length>
+    </stringQualifiers>
+    <dateQualifiers/>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

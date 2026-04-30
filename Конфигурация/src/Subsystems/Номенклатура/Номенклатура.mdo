@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d64cbeb1-e474-4a9b-83f5-620df984ddb4">
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ЗначенияХарактеристик</content>
+  <content>Catalog.Номенклатура</content>
+  <content>ChartOfCharacteristicTypes.ХарактеристикиНоменклатуры</content>
+  <content>InformationRegister.ЗначенияХарактеристикОбъектов</content>
+  <content>InformationRegister.ЦеныНоменклатуры</content>
+</mdclass:Subsystem>

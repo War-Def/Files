@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c92b7134-5504-428f-951f-d1fe46c8ffa0">
+  <producedTypes>
+    <objectType typeId="781078f8-a85a-4a98-962b-e01313fdf6be" valueTypeId="ee54c322-097a-4556-b255-8e8196558f3f"/>
+    <refType typeId="2b15c5d7-f021-43a3-83ae-7675b5d06755" valueTypeId="da990560-32b2-4172-a7cb-a4b096377203"/>
+    <selectionType typeId="dbb30ad3-4ad6-4ac0-a0eb-7f563832f14c" valueTypeId="2c8ba4ac-36ee-4aa9-8132-5dc03b5f2aa3"/>
+    <listType typeId="962aa46c-847a-467e-9cb2-08e0a3c467c0" valueTypeId="bfe2dca0-f3d5-4dbc-83f7-656c795e02eb"/>
+    <managerType typeId="7ad7f20d-643f-4f3c-a8fe-f530589769d6" valueTypeId="c0a0e814-f952-4698-abb0-7d6a738fb55f"/>
+  </producedTypes>
+  <name>ЗначенияХарактеристик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Значения характеристик</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ЗначенияХарактеристик.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ЗначенияХарактеристик.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Значение характеристики</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <owners>ChartOfCharacteristicTypes.ХарактеристикиНоменклатуры</owners>
+  <owners>ChartOfCharacteristicTypes.ХарактеристикиГостиничныхНомеров</owners>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
